@@ -1,3 +1,33 @@
+# 스프린트 미션 4
+
+## 참고사항
+
+- 상품 조회 후 이미지가 깨질 경우 img 요소의 에러 핸들러를 통해 기본 이미지로 대체하도록 설정.
+- 상품 조회 시 짧은 시간 안에 여러번 요청을 보낼 경우 예기치 않게 조회 결과가 이전 요청에 대한 응답으로 덮어쓰는 경우 발생할 수 있음.
+  이를 방지하기 위해 Web API인 AbortController를 사용하여 이전 요청에 대한 응답이 늦을 경우 요청을 취소하도록 함.
+- React context를 통해 화면 사이즈로 기기(데스크톱, 태블릿, 모바일) 구분.
+- 키워드 검색, 정렬 선택으로 인해 상품 조회가 요청되기 전 매번 page값이 1이 되도록 설정.
+- 상품 조회 요청은 훅 -> 서비스 -> api를 거쳐 요청됨
+  <img src="README_IMG/getProducts.png" width="800"/>
+
+## 결과 화면
+
+### [데스크탑]
+
+<img src="README_IMG/desktop.png" width="800"/>
+
+### [태블릿]
+
+<img src="README_IMG/tablet.png" width="500"/>
+
+### [모바일]
+
+<img src="README_IMG/mobile.png" width="300"/>
+
+### [키워드 조회]
+
+## <img src="README_IMG/search.png" width="800"/>
+
 # 스프린트 미션 4 체크리스트
 
 [Figma 디자인](https://www.figma.com/design/ZLEzeXjbE5pD8WXLl5CwWv/%ED%8C%90%EB%8B%A4%EB%A7%88%EC%BC%93?node-id=971-5324&p=f&t=77CJ0mJPZ4FAAXIM-0)
